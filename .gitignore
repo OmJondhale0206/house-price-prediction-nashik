@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Generated data, binaries & plots (regenerated via scripts)
+data/housing_data.csv
+models/*.pkl
+outputs/plots/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
